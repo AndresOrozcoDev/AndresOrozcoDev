@@ -116,6 +116,7 @@ Aplicaciones o sitios web para estudiar y aprender de programacion.
 - :man_student: [Front End Interview Handbook](https://www.frontendinterviewhandbook.com/) - Guía analítica exhaustiva con respuestas estructuradas a preguntas frecuentes de entrevistas técnicas sobre JavaScript, HTML, CSS y rendimiento web.
 - :man_student: [Freecodecamp Github](https://github.com/freeCodeCamp/freeCodeCamp) - El repositorio de código abierto más grande del mundo donde puedes contribuir al código base de freeCodeCamp, aprender desarrollo comunitario y entender flujos Git a escala masiva.
 - :man_student: [OverAPIb](https://overapi.com/) - Un índice centralizado de hojas de trucos (cheat sheets) ultracompletas de casi todos los lenguajes de programación, librerías y entornos de desarrollo.
+- :man_student: [Python Tutor](https://pythontutor.com/)
 
 ### Recursos útiles para el desarrollo <a name="resources"></a> 
 
